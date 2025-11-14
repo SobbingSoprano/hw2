@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "514181855838",
+    "project_id": "message-boar",
+    "storage_bucket": "message-boar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514181855838:android:0b4284dc9f65e198ab92cf",
+        "android_client_info": {
+          "package_name": "com.example.hw2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsNtWhIxjXYnUFmTXqihl4UEdcWp2MqIY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
