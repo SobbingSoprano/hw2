@@ -31,7 +31,12 @@ migrate_working_dir/
 .pub-cache/
 .pub/
 /build/
+build/
 /coverage/
+
+# Large executable files
+*.exe
+xampp-windows-x64-*.exe
 
 # Symbolication related
 app.*.symbols
